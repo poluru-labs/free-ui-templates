@@ -4,6 +4,30 @@ Free, customizable templates for websites, dashboards, admin panels, and full-st
 
 ---
 
+## Repository index
+
+Each row is the **GitHub repository name** (same as the clone folder on disk). Use the section link for a quick start and template lists in this README.
+
+| Folder (clone into) | Repository | Details |
+| --- | --- | --- |
+| `free-ui-templates` | [poluru-labs/free-ui-templates](https://github.com/poluru-labs/free-ui-templates) | This catalog |
+| `enterprise-web-components-templates` | [poluru-labs/enterprise-web-components-templates](https://github.com/poluru-labs/enterprise-web-components-templates) | [Enterprise Web Components Templates](#enterprise-web-components-templates) |
+| `enterprise-vue-free-ai-web-templates` | [poluru-labs/enterprise-vue-free-ai-web-templates](https://github.com/poluru-labs/enterprise-vue-free-ai-web-templates) | [Enterprise Vue Free AI Web Templates](#enterprise-vue-free-ai-web-templates) |
+| `enterprise-react-free-ai-web-templates` | [poluru-labs/enterprise-react-free-ai-web-templates](https://github.com/poluru-labs/enterprise-react-free-ai-web-templates) | [Enterprise React Free AI Web Templates](#enterprise-react-free-ai-web-templates) |
+| `enterprise-angular-free-ai-web-templates` | [poluru-labs/enterprise-angular-free-ai-web-templates](https://github.com/poluru-labs/enterprise-angular-free-ai-web-templates) | [Enterprise Angular Free AI Web Templates](#enterprise-angular-free-ai-web-templates) |
+| `subrahmanyam-poluru-free-web-mobile-templates` | [poluru-labs/subrahmanyam-poluru-free-web-mobile-templates](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates) | [Subrahmanyam Poluru Free Web & Mobile Templates](#subrahmanyam-poluru-free-web--mobile-templates) |
+| `node-api-starter` | [poluru-labs/node-api-starter](https://github.com/poluru-labs/node-api-starter) | [Node API Starter](#node-api-starter) |
+| `fastapi-realworld-projects` | [poluru-labs/fastapi-realworld-projects](https://github.com/poluru-labs/fastapi-realworld-projects) | [FastAPI Real-World Projects](#fastapi-real-world-projects) |
+| `phpkingdom` | [poluru-labs/phpkingdom](https://github.com/poluru-labs/phpkingdom) | [PHPKingdom](#phpkingdom) |
+
+```bash
+git clone https://github.com/poluru-labs/<folder-name>.git
+cd <folder-name>
+# Open that repo’s README, then cd into a template or project folder
+```
+
+---
+
 ## Collections at a glance
 
 | Collection | Stack | Best for |
@@ -12,8 +36,9 @@ Free, customizable templates for websites, dashboards, admin panels, and full-st
 | [Enterprise Vue Free AI Web Templates](#enterprise-vue-free-ai-web-templates) | Vue 3, Vite, Vue Router, `@poluru-labs/enterprise-design-system-vue` | AI SaaS, CRM, HR, finance, and ops dashboards |
 | [Enterprise React Free AI Web Templates](#enterprise-react-free-ai-web-templates) | React 18+, Vite, React Router, `@poluru-labs/enterprise-design-system-react` | AI ops consoles, LLM ops, RAG, moderation, and admin workspaces |
 | [Enterprise Angular Free AI Web Templates](#enterprise-angular-free-ai-web-templates) | Angular 21, standalone components, `@poluru-labs/enterprise-design-system-angular` | 35 AI-focused admin and ops demos with signals + OnPush |
-| [Free Web & Mobile Templates](#subrahmanyam-poluru-free-web--mobile-templates) | HTML, Bootstrap 5, Chart.js (no build step) | Marketing sites, admin dashboards, and vertical landing pages |
-| [FastAPI Real-World Projects](#fastapi-realworld-projects) | Python, FastAPI, Docker, tests | Backend APIs with auth, databases, WebSockets, and jobs |
+| [Free Web & Mobile Templates](#subrahmanyam-poluru-free-web--mobile-templates) | Bootstrap, Tailwind, Vue, React, Angular | Marketing sites, AI workspace shells, and vertical demos |
+| [Node API Starter](#node-api-starter) | Node.js, TypeScript, Express-style JSON APIs | Deterministic AI-adjacent APIs with mocks and tests |
+| [FastAPI Real-World Projects](#fastapi-real-world-projects) | Python, FastAPI, Docker, tests | Backend APIs with auth, databases, WebSockets, and jobs |
 | [PHPKingdom Tutorials](#phpkingdom) | HTML examples, Node.js tracks, local catalog dashboard | Large tutorial library with exercises and starter templates |
 
 ---
@@ -200,9 +225,19 @@ Customize brand tokens in `src/styles.scss`, shell and demo data in `src/app/app
 
 ## Subrahmanyam Poluru Free Web & Mobile Templates
 
-**Repository:** [github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates)
+**Repository:** [poluru-labs/subrahmanyam-poluru-free-web-mobile-templates](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates)
 
-Responsive **Bootstrap 5** website and admin templates—**no build step**. Templates live under `web/bootstrap/` with HTML, assets, and per-template README files. Browse all entries from [`web/bootstrap/index.html`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/bootstrap).
+Multi-stack templates under `web/`—pick a framework folder, then an `ai-*` or enterprise template inside it.
+
+| Folder | Stack | Notes |
+| --- | --- | --- |
+| [`web/bootstrap/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/bootstrap) | HTML, Bootstrap 5, Chart.js | No build step; catalog at `web/bootstrap/index.html` |
+| [`web/tailwind/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/tailwind) | HTML, Tailwind | Static pages and dashboards |
+| [`web/vue/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/vue) | Vue 3, Vite, daisyUI | AI product workspace shells (`ai-*` folders) |
+| [`web/react/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/react) | React, Vite | AI and enterprise templates with `mock-data/` |
+| [`web/angular/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/angular) | Angular | AI-focused standalone apps |
+
+Responsive **Bootstrap 5** website and admin templates—**no build step** in `web/bootstrap/`. Each template directory has its own README. Browse Bootstrap entries from [`web/bootstrap/index.html`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/bootstrap).
 
 **Available templates**
 
@@ -238,9 +273,29 @@ python3 -m http.server 8000
 
 ---
 
-## fastapi-realworld-projects
+## Node API Starter
 
-**Repository:** [github.com/poluru-labs/fastapi-realworld-projects](https://github.com/poluru-labs/fastapi-realworld-projects)
+**Repository:** [poluru-labs/node-api-starter](https://github.com/poluru-labs/node-api-starter)
+
+TypeScript **JSON API** starter with health checks, tests, CI, and Docker. Each sibling folder is a small, self-contained service (in-memory state, fixtures under `mocks/`) for accessibility checks, RAG evaluation, agent observability, systematic review, and similar workflows—deterministic handlers without live model or external API calls.
+
+**Layout:** one folder per API, named `node-ai-<topic>/` (for example `node-ai-accessibility-auditor/`, `node-ai-rag-evaluation/`).
+
+```bash
+git clone https://github.com/poluru-labs/node-api-starter.git
+cd node-api-starter/node-ai-accessibility-auditor   # any project folder
+npm install
+npm test
+npm start
+```
+
+See the [projects index](https://github.com/poluru-labs/node-api-starter#projects) in the upstream README for every folder and route summary.
+
+---
+
+## FastAPI Real-World Projects
+
+**Repository:** [poluru-labs/fastapi-realworld-projects](https://github.com/poluru-labs/fastapi-realworld-projects)
 
 Real-world **FastAPI** projects with **authentication**, **databases**, **WebSockets**, and **background jobs**. Includes **tests**, **Docker** setup, and step-by-step guides. **MIT** license.
 
@@ -264,7 +319,7 @@ cd fastapi-realworld-projects
 
 ## PHPKingdom
 
-**Repository:** [github.com/poluru-labs/phpkingdom](https://github.com/poluru-labs/phpkingdom)
+**Repository:** [poluru-labs/phpkingdom](https://github.com/poluru-labs/phpkingdom)
 
 Tutorial packs for **[phpkingdom.com](https://phpkingdom.com)**—practical HTML examples, exercises, and starter templates for web and Node.js topics. Includes a local **Bootstrap 5 dashboard** (brand **PHPKINGDOM** `#DA0037`) to browse courses and open examples.
 
