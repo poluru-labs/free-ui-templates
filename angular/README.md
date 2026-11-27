@@ -2,7 +2,7 @@
 
 **Repository:** [github.com/poluru-labs/enterprise-angular-free-ai-web-templates](https://github.com/poluru-labs/enterprise-angular-free-ai-web-templates)
 
-**35** standalone **Angular 21** demos for AI dashboards, ops consoles, and admin workspaces. Each `ai-*` folder is its own app with **`@poluru-labs/enterprise-design-system-angular`**, light UI with per-template brand colors, **Roboto + Lato** on EDS dashboards, demo data, **signals + `OnPush`** on showcase apps, and **`ng build`** / **`ng test --watch=false`**. **MIT** license.
+**50** standalone **Angular 21** demos for AI dashboards, ops consoles, and admin workspaces. Each `ai-*` folder is its own app with **`@poluru-labs/enterprise-design-system-angular`**, light UI with per-template brand colors, **Roboto + Lato** on EDS dashboards, demo data, **signals + `OnPush`** on showcase apps, and **`ng build`** / **`ng test --watch=false`**. **MIT** license.
 
 Part of the [Free UI Templates](../README.md) catalog.
 
@@ -20,7 +20,7 @@ Part of the [Free UI Templates](../README.md) catalog.
 | `ai-support-copilot-dashboard` | Harbor Desk | Support queue, drafts, CSAT |
 | `ai-guardrails-policy-center` | Reef · Guardrails | Filters, PII, safety policies |
 
-See the [full 35-template table](https://github.com/poluru-labs/enterprise-angular-free-ai-web-templates#templates-35) in the upstream README.
+See the [full 50-template table](https://github.com/poluru-labs/enterprise-angular-free-ai-web-templates#templates-50) in the upstream README.
 
 ## Getting started
 

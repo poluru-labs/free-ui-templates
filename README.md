@@ -35,7 +35,7 @@ cd <folder-name>
 | [Enterprise Web Components Templates](#enterprise-web-components-templates) | Vite, vanilla custom elements, Bootstrap 5, `@poluru-labs/enterprise-design-system-wc` | Framework-agnostic enterprise dashboards with reusable `eds-*` controls |
 | [Enterprise Vue Free AI Web Templates](#enterprise-vue-free-ai-web-templates) | Vue 3, Vite, Vue Router, `@poluru-labs/enterprise-design-system-vue` | AI SaaS, CRM, HR, finance, and ops dashboards |
 | [Enterprise React Free AI Web Templates](#enterprise-react-free-ai-web-templates) | React 18+, Vite, React Router, `@poluru-labs/enterprise-design-system-react` | AI ops consoles, LLM ops, RAG, moderation, and admin workspaces |
-| [Enterprise Angular Free AI Web Templates](#enterprise-angular-free-ai-web-templates) | Angular 21, standalone components, `@poluru-labs/enterprise-design-system-angular` | 35 AI-focused admin and ops demos with signals + OnPush |
+| [Enterprise Angular Free AI Web Templates](#enterprise-angular-free-ai-web-templates) | Angular 21, standalone components, `@poluru-labs/enterprise-design-system-angular` | 50 AI-focused admin and ops demos with signals + OnPush |
 | [Free Web & Mobile Templates](#subrahmanyam-poluru-free-web--mobile-templates) | Bootstrap, Tailwind, Vue, React, Angular | Marketing sites, AI workspace shells, and vertical demos |
 | [Node API Starter](#node-api-starter) | Node.js, TypeScript, Express-style JSON APIs | Deterministic AI-adjacent APIs with mocks and tests |
 | [FastAPI Real-World Projects](#fastapi-real-world-projects) | Python, FastAPI, Docker, tests | Backend APIs with auth, databases, WebSockets, and jobs |
@@ -56,7 +56,7 @@ Free enterprise-grade dashboard and web app templates built with **Bootstrap 5**
 - Distinct header chrome per product (tickers, pipeline pills, SLA ribbons, and similar)
 - **Node.js 20+** required; no root monorepo `package.json`—work inside one template folder
 
-**Featured templates (19 workflows)**
+**Featured templates (50 Vite apps: 19 core workflows, plus AI quality and industry verticals)**
 
 | Product | Use case | Dev port | Folder |
 | --- | --- | ---: | --- |
@@ -80,7 +80,7 @@ Free enterprise-grade dashboard and web app templates built with **Bootstrap 5**
 | Aurevia | Banking payments and clearing | 5191 | `enterprise-banking-operations` |
 | Loom | Content operations and publishing | 5192 | `enterprise-content-operations` |
 
-The repo also includes additional enterprise folders (for example customer success, data governance, developer platform, education, energy, events, hospitality, logistics, manufacturing, marketing, public sector, revenue cycle, subscriptions, travel, and vendor management). Browse the full tree on GitHub.
+The same repository also ships **14 AI quality workspaces** (`enterprise-ai-*`) and **17 industry verticals** (customer success, data governance, developer platform, education, energy, events, hospitality, IT ops, logistics, manufacturing, marketing, public sector, revenue cycle, subscriptions, travel, vendor management, and claims copilot). See the [web-components catalog](web-components/README.md) for the full 50-folder table.
 
 **Getting started**
 
@@ -127,6 +127,8 @@ A curated collection of **Vue 3** templates for AI dashboards, SaaS products, ad
 | Marigold Success (`ai-customer-success-hub`) | Health, renewals, onboarding — `#F2C46A` | 5202 |
 | Cobalt Governance (`ai-data-governance-platform`) | Ownership, quality, catalogs — `#3368A0` | 5203 |
 
+**35** Vue 3 apps in the upstream repo, including Tide DevOps, Hearth employee experience, Northline engineering, Copperlane expenses, Wardline healthcare, Deskline ITSM, Courtyard learning, Briefwell legal, Waybill logistics, Marquee marketing, Allyard partners, Purchasewell procurement, Specboard product, Lotwell real estate, Hirewell recruiting, Studyhall research, Ledgerline revenue, Watchline security, Postwell social, Stockwell supply chain, and Flowwell workflows. See [vue/README.md](vue/README.md) for ports.
+
 **Getting started** (Node.js 20+)
 
 ```bash
@@ -166,7 +168,7 @@ Production-shaped **React** templates for AI dashboards, ops consoles, and admin
 | `ai-synthetic-data-studio` | Poluru Synth Studio | Synthetic data, privacy, TSTR evals |
 | `enterprise-dashboard` | Poluru DC | Facilities, power, capacity, tickets (React 19 + TS) |
 
-Additional folders in the repo include agent builder, API gateway, document processing, edge inference, energy optimization, experimentation, financial risk, and related AI ops surfaces. Some entries (for example voice operations and security operations) may be README stubs until the Vite app lands—check each folder before running.
+The upstream repo now has **57** folders (see [react/README.md](react/README.md)). Newer apps include agent builder, brand identity studio, chart builder, chat workspace, code review assistant, document assistant, knowledge base, and semantic search. `ai-security-operations-center` is still a README stub; `ai-voice-operations-dashboard` is a minimal Vite shell.
 
 **Getting started** (Node.js 20+; Node 18 works on several older templates)
 
@@ -190,7 +192,7 @@ npm run dev
 
 **Repository:** [github.com/poluru-labs/enterprise-angular-free-ai-web-templates](https://github.com/poluru-labs/enterprise-angular-free-ai-web-templates)
 
-**35** standalone **Angular 21** demos for AI dashboards, ops consoles, and admin workspaces. Uses **`@poluru-labs/enterprise-design-system-angular`**, light UI with per-template brand colors, **Roboto + Lato** on EDS dashboards, demo data, **signals + `OnPush`** on showcase apps, and **`ng build`** / **`ng test --watch=false`** in each project. **MIT** license.
+**50** standalone **Angular 21** demos for AI dashboards, ops consoles, and admin workspaces. Uses **`@poluru-labs/enterprise-design-system-angular`**, light UI with per-template brand colors, **Roboto + Lato** on EDS dashboards, demo data, **signals + `OnPush`** on showcase apps, and **`ng build`** / **`ng test --watch=false`** in each project. **MIT** license.
 
 **Sample of templates**
 
@@ -206,7 +208,7 @@ npm run dev
 | `ai-support-copilot-dashboard` | Harbor Desk | Support queue, drafts, CSAT |
 | `ai-guardrails-policy-center` | Reef · Guardrails | Filters, PII, safety policies |
 
-See the [full 35-template table](https://github.com/poluru-labs/enterprise-angular-free-ai-web-templates#templates-35) in the upstream README.
+See the [full 50-template table](https://github.com/poluru-labs/enterprise-angular-free-ai-web-templates#templates-50) in the upstream README. Recent additions include accessibility remediation, contract clause comparison, demand forecasting, design-to-component, diagrams, image description, learning paths, localization review, meeting actions, NL query builder, process discovery, literature mapping, resume matching, spreadsheet formulas, and test-case generation.
 
 **Getting started** (Node.js 20+ LTS)
 
@@ -227,19 +229,19 @@ Customize brand tokens in `src/styles.scss`, shell and demo data in `src/app/app
 
 **Repository:** [poluru-labs/subrahmanyam-poluru-free-web-mobile-templates](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates)
 
-Multi-stack templates under `web/`—pick a framework folder, then an `ai-*` or enterprise template inside it.
+Multi-stack templates under `web/`—**240** folders across five stacks. Pick a framework folder, then an `ai-*` or vertical template inside it.
 
-| Folder | Stack | Notes |
-| --- | --- | --- |
-| [`web/bootstrap/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/bootstrap) | HTML, Bootstrap 5, Chart.js | No build step; catalog at `web/bootstrap/index.html` |
-| [`web/tailwind/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/tailwind) | HTML, Tailwind | Static pages and dashboards |
-| [`web/vue/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/vue) | Vue 3, Vite, daisyUI | AI product workspace shells (`ai-*` folders) |
-| [`web/react/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/react) | React, Vite | AI and enterprise templates with `mock-data/` |
-| [`web/angular/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/angular) | Angular | AI-focused standalone apps |
+| Folder | Stack | Count | Notes |
+| --- | --- | ---: | --- |
+| [`web/bootstrap/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/bootstrap) | HTML, Bootstrap 5, Chart.js | 50 | No build step; catalog at `web/bootstrap/index.html` |
+| [`web/tailwind/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/tailwind) | HTML, Tailwind v4 browser build | 49 | Static pages; `school-parent-dashboard` is React + Vite |
+| [`web/react/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/react) | React, Vite | 41 | AI and enterprise templates with `mock-data/` |
+| [`web/vue/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/vue) | Vue 3, Vite | 50 | `ai-*` product workspace shells |
+| [`web/angular/`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/angular) | Angular | 50 | AI-focused standalone apps |
 
-Responsive **Bootstrap 5** website and admin templates—**no build step** in `web/bootstrap/`. Each template directory has its own README. Browse Bootstrap entries from [`web/bootstrap/index.html`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/bootstrap).
+Each template directory has its own README. Browse Bootstrap entries from [`web/bootstrap/index.html`](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates/tree/main/web/bootstrap). Full folder tables live in the [upstream README](https://github.com/poluru-labs/subrahmanyam-poluru-free-web-mobile-templates#readme).
 
-**Available templates**
+**Sample Bootstrap templates**
 
 | # | Name | Location | Notes |
 | ---: | --- | --- | --- |

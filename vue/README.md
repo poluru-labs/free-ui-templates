@@ -24,6 +24,29 @@ Part of the [Free UI Templates](../README.md) catalog.
 | Folio Content Ops (`ai-content-operations-platform`) | Plan, create, review, publish — `#102E50` | 5201 |
 | Marigold Success (`ai-customer-success-hub`) | Health, renewals, onboarding — `#F2C46A` | 5202 |
 | Cobalt Governance (`ai-data-governance-platform`) | Ownership, quality, catalogs — `#3368A0` | 5203 |
+| Tide DevOps (`ai-devops-control-center`) | Pipelines, environments, deploys | 5204 |
+| Hearth Experience (`ai-employee-experience-portal`) | Services, feedback, announcements | 5205 |
+| Northline Engineering (`ai-engineering-operations-dashboard`) | Services, incidents, on-call | 5218 |
+| Copperlane Expenses (`ai-expense-approval-workspace`) | Travel, software, meals | 5219 |
+| Wardline Healthcare (`ai-healthcare-operations-dashboard`) | Units, rooms, shifts | 5220 |
+| Deskline ITSM (`ai-it-service-management-portal`) | Tickets, changes, assets | 5221 |
+| Courtyard Learning (`ai-learning-management-workspace`) | Courses, paths, sessions | 5222 |
+| Briefwell Legal (`ai-legal-operations-workspace`) | Matters, contracts, counsel | 5223 |
+| Waybill Logistics (`ai-logistics-management-portal`) | Loads, hubs, carriers | 5224 |
+| Marquee Marketing (`ai-marketing-command-center`) | Campaigns, audiences, content | 5173 |
+| Allyard Partners (`ai-partner-management-platform`) | Partners, deals, enablement | 5225 |
+| Purchasewell Procurement (`ai-procurement-management-dashboard`) | Orders, suppliers, receipts | 5226 |
+| Specboard Product (`ai-product-management-workspace`) | Roadmap, specs, backlog | 5227 |
+| Lotwell Real Estate (`ai-real-estate-portfolio-dashboard`) | Properties, leases, occupancy | 5228 |
+| Hirewell Recruiting (`ai-recruitment-operations-dashboard`) | Roles, candidates, offers | 5229 |
+| Studyhall Research (`ai-research-intelligence-workspace`) | Studies, papers, grants | 5230 |
+| Ledgerline Revenue (`ai-revenue-intelligence-dashboard`) | Accounts, invoices, quota | 5231 |
+| Watchline Security (`ai-security-operations-center`) | Incidents, assets, access reviews | 5232 |
+| Postwell Social (`ai-social-media-management-dashboard`) | Weekly publishing calendar | 5233 |
+| Stockwell Supply Chain (`ai-supply-chain-control-tower`) | Orders, suppliers, warehouses | 5234 |
+| Flowwell Workflows (`ai-workflow-automation-studio`) | Process library and run history | 5235 |
+
+**35** Vue 3 apps in the upstream repository.
 
 ## Getting started
 

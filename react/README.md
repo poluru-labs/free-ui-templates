@@ -2,7 +2,7 @@
 
 **Repository:** [github.com/poluru-labs/enterprise-react-free-ai-web-templates](https://github.com/poluru-labs/enterprise-react-free-ai-web-templates)
 
-Free, production-shaped **React** templates for AI dashboards, ops consoles, and admin workspaces. **49** template folders — **48** are self-contained **Vite** apps with **Bootstrap 5**, [`@poluru-labs/enterprise-design-system-react`](https://www.npmjs.com/package/@poluru-labs/enterprise-design-system-react), mock data under `src/data/`, and **Vitest** where included. Maintained by [Poluru Labs](https://polurus.com). **MIT** license.
+Free, production-shaped **React** templates for AI dashboards, ops consoles, and admin workspaces. **57** template folders — **56** are self-contained **Vite** apps with **Bootstrap 5**, [`@poluru-labs/enterprise-design-system-react`](https://www.npmjs.com/package/@poluru-labs/enterprise-design-system-react), mock data under `src/data/`, and **Vitest** where included. `ai-security-operations-center` is still a README stub. Maintained by [Poluru Labs](https://polurus.com). **MIT** license.
 
 Part of the [Free UI Templates](../README.md) catalog.
 
@@ -61,18 +61,24 @@ Light Bootstrap desk UIs (Roboto + Lato, branded headers). Each folder sets an e
 | Folder | Product / title | Dev port | Status |
 | --- | --- | ---: | --- |
 | `ai-accessibility-auditor` | AuditDesk | 5207 | App |
+| `ai-agent-builder` | Agent Builder | 5173 | App |
 | `ai-agent-builder-studio` | Agent Builder Studio | 5189 | App |
 | `ai-agent-monitoring-dashboard` | AgentPulse | 5173 | App |
 | `ai-algorithmic-fairness-auditor` | ParityDesk | 5208 | App |
 | `ai-api-gateway-dashboard` | API Gateway (starter shell) | 5189 | App |
 | `ai-assistive-learning-platform` | LearnDesk | 5209 | App |
+| `ai-brand-identity-studio` | Brand Identity Studio | 5173 | App |
+| `ai-chart-builder` | Chart Builder | 5173 | App |
+| `ai-chat-workspace` | Chat Workspace | 5173 | App |
 | `ai-citation-verification-console` | CiteDesk | 5210 | App |
+| `ai-code-review-assistant` | Code Review Assistant | 5173 | App |
 | `ai-computer-vision-dashboard` | Sightline | 5173 | App |
 | `ai-content-moderation-dashboard` | ReviewBay | 5173 | App |
 | `ai-data-pipeline-dashboard` | Conduit | 5192 | App |
 | `ai-data-provenance-explorer` | ProvDesk | 5211 | App |
 | `ai-dataset-quality-inspector` | QualDesk | 5212 | App |
 | `ai-disaster-resource-coordinator` | ReliefDesk | 5213 | App |
+| `ai-document-assistant` | DocDesk | 5173 | App |
 | `ai-document-processing-dashboard` | Pagewise | 5194 | App |
 | `ai-document-rag-dashboard` | Contextly | 5173 | App |
 | `ai-edge-inference-dashboard` | CareLine | 5195 | App |
@@ -84,6 +90,7 @@ Light Bootstrap desk UIs (Roboto + Lato, branded headers). Each folder sets an e
 | `ai-healthcare-operations-dashboard` | ClinicPulse | 5200 | App |
 | `ai-human-in-the-loop-workspace` | ReviewLoop | 5201 | App |
 | `ai-inference-benchmarking-lab` | BenchDesk | 5214 | App |
+| `ai-knowledge-base` | KbDesk | 5173 | App |
 | `ai-knowledge-base-dashboard` | KnowPulse | 5202 | App |
 | `ai-legal-contract-intelligence-dashboard` | ContractPulse | 5203 | App |
 | `ai-llm-ops-dashboard` | Poluru LLM Ops | 5185 | App |
@@ -103,7 +110,8 @@ Light Bootstrap desk UIs (Roboto + Lato, branded headers). Each folder sets an e
 | `ai-scientific-literature-mapper` | LitDesk | 5219 | App |
 | `ai-search-analytics-dashboard` | Search Analytics (starter shell) | 5189 | App |
 | `ai-security-operations-center` | Security Operations | — | README stub only |
-| `ai-supply-chain-control-tower` | Supply Chain Control Tower | 5205 | App |
+| `ai-semantic-search` | SearchDesk | 5173 | App |
+| `ai-supply-chain-control-tower` | ChainPulse | 5205 | App |
 | `ai-support-helpdesk-dashboard` | Relay | 5189 | App |
 | `ai-synthetic-data-studio` | Poluru Synth Studio | 5194 | App |
 | `ai-translation-operations-dashboard` | Translation Operations | 5206 | App |
