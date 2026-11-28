@@ -149,4 +149,4 @@ vite.config.ts.timestamp-*
 .turbo
 
 
-.DB_Store
+.DS_Store
